@@ -1,0 +1,214 @@
+{
+  "version": "1.0.0",
+  "note": "This manifest only references original upstream GitHub repositories. No third-party source code is bundled in this package.",
+  "repos": [
+    {
+      "id": "impeccable",
+      "name": "Impeccable",
+      "group": "design-skills",
+      "folder": "design-skills/impeccable",
+      "url": "https://github.com/pbakaus/impeccable.git",
+      "description": "Self-review, critique, audit & design vocabulary"
+    },
+    {
+      "id": "taste-skill",
+      "name": "Taste Skill",
+      "group": "design-skills",
+      "folder": "design-skills/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill.git",
+      "description": "Taste, art direction, copywriting & visual direction"
+    },
+    {
+      "id": "ui-ux-pro-max-skill",
+      "name": "UI/UX Pro Max Skill",
+      "group": "design-skills",
+      "folder": "design-skills/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "description": "Searchable UI/UX rules, palettes, font pairings & design systems"
+    },
+    {
+      "id": "hallmark",
+      "name": "Hallmark",
+      "group": "design-skills",
+      "folder": "design-skills/hallmark",
+      "url": "https://github.com/Nutlope/hallmark.git",
+      "description": "Anti-AI-slop landing pages, themes, redesigns & audits"
+    },
+    {
+      "id": "emil-skills",
+      "name": "Emil Kowalski Skills",
+      "group": "design-skills",
+      "folder": "design-skills/skills",
+      "url": "https://github.com/emilkowalski/skills.git",
+      "description": "Design engineering polish, interaction craft & animation decisions"
+    },
+    {
+      "id": "awesome-design-md",
+      "name": "Awesome DESIGN.md",
+      "group": "design-skills",
+      "folder": "design-skills/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md.git",
+      "description": "134 brand DESIGN.md design system analyses"
+    },
+    {
+      "id": "logo-design-skill",
+      "name": "Logo Design Skill",
+      "group": "design-skills",
+      "folder": "design-skills/logo-design-skill",
+      "url": "https://github.com/kaankiziltug/logo-design-skill.git",
+      "description": "Original SVG logo design, optical corrections & favicon tooling"
+    },
+    {
+      "id": "gsap-skills",
+      "name": "GSAP Skills",
+      "group": "design-skills",
+      "folder": "design-skills/gsap-skills",
+      "url": "https://github.com/greensock/gsap-skills.git",
+      "description": "Official GSAP skills (core, timeline, ScrollTrigger, plugins, React)"
+    },
+    {
+      "id": "dimensional-drawing",
+      "name": "Dimensional Drawing",
+      "group": "design-skills",
+      "folder": "design-skills/dimensional-drawing",
+      "url": "https://github.com/enesozturk/dimensional-drawing.git",
+      "description": "Apple-style dimensional UI component spec sheets"
+    },
+    {
+      "id": "pattern-craft",
+      "name": "Pattern Craft",
+      "group": "design-skills",
+      "folder": "design-skills/pattern-craft",
+      "url": "https://github.com/megh-bari/pattern-craft.git",
+      "description": "Copy-paste CSS & Tailwind background patterns and gradients"
+    },
+    {
+      "id": "affectui",
+      "name": "AffectUI",
+      "group": "animation",
+      "folder": "animation/affectui",
+      "url": "https://github.com/flohoeller/affectui.git",
+      "description": "React/shadcn UI components for AI agents (traces, trees, approvals)"
+    },
+    {
+      "id": "motion",
+      "name": "Motion",
+      "group": "animation",
+      "folder": "animation/motion",
+      "url": "https://github.com/motiondivision/motion.git",
+      "description": "Motion (formerly Framer Motion) animation engine"
+    },
+    {
+      "id": "lottie-web",
+      "name": "lottie-web",
+      "group": "animation",
+      "folder": "animation/lottie-web",
+      "url": "https://github.com/airbnb/lottie-web.git",
+      "description": "After Effects / Bodymovin JSON vector animations"
+    },
+    {
+      "id": "anime",
+      "name": "Anime.js",
+      "group": "animation",
+      "folder": "animation/anime",
+      "url": "https://github.com/juliangarnier/anime.git",
+      "description": "Lightweight JS animation engine (CSS, SVG, Canvas, WebGL)"
+    },
+    {
+      "id": "motion-canvas",
+      "name": "Motion Canvas",
+      "group": "animation",
+      "folder": "animation/motion-canvas",
+      "url": "https://github.com/motion-canvas/motion-canvas.git",
+      "description": "Procedural TypeScript vector explainer videos"
+    },
+    {
+      "id": "manim",
+      "name": "Manim",
+      "group": "animation",
+      "folder": "animation/manim",
+      "url": "https://github.com/ManimCommunity/manim.git",
+      "description": "Python mathematical & technical animation engine"
+    },
+    {
+      "id": "two.js",
+      "name": "Two.js",
+      "group": "animation",
+      "folder": "animation/two.js",
+      "url": "https://github.com/jonobr1/two.js.git",
+      "description": "Renderer-agnostic 2D drawing API (SVG, Canvas2D, WebGL)"
+    },
+    {
+      "id": "konva",
+      "name": "Konva",
+      "group": "animation",
+      "folder": "animation/konva",
+      "url": "https://github.com/konvajs/konva.git",
+      "description": "Interactive HTML5 2D Canvas scene-graph framework"
+    },
+    {
+      "id": "TweenJS",
+      "name": "TweenJS",
+      "group": "animation",
+      "folder": "animation/TweenJS",
+      "url": "https://github.com/CreateJS/TweenJS.git",
+      "description": "Classic chained JavaScript tweening library"
+    },
+    {
+      "id": "lume",
+      "name": "LUME",
+      "group": "animation",
+      "folder": "animation/lume",
+      "url": "https://github.com/lume/lume.git",
+      "description": "HTML-first 2D & 3D custom-element toolkit"
+    },
+    {
+      "id": "gifenc",
+      "name": "gifenc",
+      "group": "animation",
+      "folder": "animation/gifenc",
+      "url": "https://github.com/mattdesl/gifenc.git",
+      "description": "Fast pure-JS GIF encoder (browser & Node.js)"
+    },
+    {
+      "id": "shifty",
+      "name": "Shifty",
+      "group": "animation",
+      "folder": "animation/shifty",
+      "url": "https://github.com/jeremyckahn/shifty.git",
+      "description": "Minimal, high-speed TypeScript tweening core"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "group": "animation",
+      "folder": "animation/ola",
+      "url": "https://github.com/franciscop/ola.git",
+      "description": "Smooth real-time number interpolation"
+    },
+    {
+      "id": "beui",
+      "name": "beUI",
+      "group": "animation",
+      "folder": "animation/beui",
+      "url": "https://github.com/starc007/ui-components.git",
+      "description": "Copy-and-own animated React/Tailwind/Motion UI components & skills"
+    },
+    {
+      "id": "lucide-animated",
+      "name": "lucide-animated",
+      "group": "animation",
+      "folder": "animation/lucide-animated",
+      "url": "https://github.com/pqoqubbw/icons.git",
+      "description": "469 animated .tsx icons (Lucide + Motion, shadcn registry)"
+    },
+    {
+      "id": "snapdom",
+      "name": "SnapDOM",
+      "group": "animation",
+      "folder": "animation/snapdom",
+      "url": "https://github.com/zumerlab/snapdom.git",
+      "description": "Zero-dependency DOM capture & export engine (PNG, SVG, canvas)"
+    }
+  ]
+}

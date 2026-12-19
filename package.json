@@ -1,0 +1,39 @@
+{
+  "name": "design-ui-ux-library",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI installer that fetches curated UI/UX design skills, brand references, and animation/motion libraries directly from their original GitHub repositories.",
+  "type": "module",
+  "bin": {
+    "design-ui-ux-library": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "registry.json",
+    "AGENTS.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ui",
+    "ux",
+    "design-system",
+    "ai-agents",
+    "skills",
+    "animation",
+    "motion",
+    "cli",
+    "design-engineering"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vishnuvmx/design-ui-ux-skill.git"
+  },
+  "homepage": "https://github.com/vishnuvmx/design-ui-ux-skill#readme",
+  "bugs": {
+    "url": "https://github.com/vishnuvmx/design-ui-ux-skill/issues"
+  },
+  "license": "MIT"
+}
